@@ -1,2 +1,1 @@
-# Mini-Rule-Based-IDS
-Ruled-based IDS hosted on Linux system
+# Host-Based Intrusion Detection System
