@@ -1,0 +1,14 @@
+{
+  "interface": "enp0s3",
+  "protected_ip": "192.168.56.20",
+  "icmp_rate": {
+    "threshold": 100,
+    "window_seconds": 1.0
+  },
+  "alert_cooldown_seconds": 5.0,
+  "port_scan": {
+    "threshold": 20,
+    "window_seconds": 10.0
+  },
+  "results_dir": "results"
+}
